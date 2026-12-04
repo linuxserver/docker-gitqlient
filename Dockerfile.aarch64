@@ -40,7 +40,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=GitQlient \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 COPY --from=buildstage /build-out/ /
