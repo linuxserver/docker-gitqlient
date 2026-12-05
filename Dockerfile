@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/linuxserver/baseimage-alpine:3.24 AS buildstage
+FROM ghcr.io/linuxserver/baseimage-alpine:3.25 AS buildstage
 
 ARG GITQLIENT_RELEASE
 
@@ -30,7 +30,7 @@ RUN \
   make -j 4 && \
   make install
 
-FROM ghcr.io/linuxserver/baseimage-selkies:alpine324
+FROM ghcr.io/linuxserver/baseimage-selkies:alpine325
 
 # set version label
 ARG BUILD_DATE
